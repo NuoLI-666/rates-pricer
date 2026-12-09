@@ -1,7 +1,9 @@
 """Download a snapshot of the ECB euro-area AAA par-yield curve (dataset YC).
 
-Usage: python scripts/fetch_ecb.py YYYY-MM-DD
-Writes data/raw/ecb_yc_<date>.csv (ECB export, untouched) and
+Usage: python scripts/fetch_ecb.py YYYY-MM-DD [ecb_export.csv]
+With a second argument, an ECB CSV export already downloaded (format=csvdata) is used
+instead of the API; it may contain several dates, only YYYY-MM-DD is kept.
+Writes data/raw/ecb_yc_<date>.csv (API download, untouched) and
 data/ecb_aaa_par_yields_<date>.csv (tenor,par_yield_pct,series_key) used by the library.
 Series key: YC/B.U2.EUR.4F.G_N_A.SV_C_YM.PY_<tenor> (Svensson par yields, AAA-rated
 central government bonds, all euro-area issuers).
@@ -18,16 +20,23 @@ BASE = "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
 
-def main(date: str) -> None:
-    key = "+".join("PY_" + t for t in TENORS)
-    url = f"{BASE}{key}?format=csvdata&startPeriod={date}&endPeriod={date}"
-    with urllib.request.urlopen(url, timeout=60) as r:
-        raw = r.read().decode("utf-8")
-    os.makedirs(os.path.join(ROOT, "data", "raw"), exist_ok=True)
-    with open(os.path.join(ROOT, "data", "raw", f"ecb_yc_{date}.csv"), "w") as f:
-        f.write(raw)
+def main(date: str, local: str = None) -> None:
+    if local:
+        with open(local, encoding="utf-8") as f:
+            raw = f.read()
+    else:
+        key = "+".join("PY_" + t for t in TENORS)
+        url = f"{BASE}{key}?format=csvdata&startPeriod={date}&endPeriod={date}"
+        with urllib.request.urlopen(url, timeout=60) as r:
+            raw = r.read().decode("utf-8")
+    if not local:
+        os.makedirs(os.path.join(ROOT, "data", "raw"), exist_ok=True)
+        with open(os.path.join(ROOT, "data", "raw", f"ecb_yc_{date}.csv"), "w") as f:
+            f.write(raw)
     rows = {}
     for row in csv.DictReader(io.StringIO(raw)):
+        if row["TIME_PERIOD"] != date:
+            continue
         tenor = row["DATA_TYPE_FM"].split("_", 1)[1]
         rows[tenor] = (row["OBS_VALUE"], row["KEY"])
     missing = [t for t in TENORS if t not in rows]
@@ -43,4 +52,4 @@ def main(date: str) -> None:
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
