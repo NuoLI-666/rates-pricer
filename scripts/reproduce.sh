@@ -4,7 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j
-ctest --test-dir build --output-on-failure | tee results/ctest.txt
+ctest --test-dir build --output-on-failure | sed "s|$PWD/||" | tee results/ctest.txt
 python3 -m pytest -q tests/python | tee results/pytest.txt
 ./build/make_portfolio 10000 20261209 data/portfolio_10k.csv
 ./build/make_portfolio 50 7 data/portfolio_sample.csv 0.2
