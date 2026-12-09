@@ -1,0 +1,9 @@
+benchmark,threads,median_ms,speedup_vs_1_thread
+BM_Revalue,1,5.781,1.00
+BM_Revalue,2,4.852,1.19
+BM_Revalue,4,6.272,0.92
+BM_Revalue,8,5.036,1.15
+BM_RiskReport,1,150.312,1.00
+BM_RiskReport,2,89.809,1.67
+BM_RiskReport,4,93.436,1.61
+BM_RiskReport,8,94.962,1.58

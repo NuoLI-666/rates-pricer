@@ -52,7 +52,7 @@ def speedup_figure():
         bench = json.load(f)
     medians = {}
     for b in bench["benchmarks"]:
-        if b.get("aggregate_name") != "median":
+        if b.get("aggregate_name") != "median" or "/" not in b["run_name"]:
             continue
         name, arg = b["run_name"].split("/")[0], b["run_name"].split("/")[1]
         medians[(name, int(arg) if arg.isdigit() else arg)] = b["real_time"]

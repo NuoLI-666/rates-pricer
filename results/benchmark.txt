@@ -1,0 +1,39 @@
+-------------------------------------------------------------------------------------------
+Benchmark                                 Time             CPU   Iterations UserCounters...
+-------------------------------------------------------------------------------------------
+BM_Bootstrap_mean                       149 us          147 us            5 quotes=18
+BM_Bootstrap_median                     160 us          159 us            5 quotes=18
+BM_Bootstrap_stddev                    23.5 us         25.2 us            5 quotes=0
+BM_Bootstrap_cv                       15.77 %         17.20 %             5 quotes=0.00%
+BM_Revalue/1/real_time_mean            6.60 ms         6.56 ms            5 trades=10k trades_per_s=1.56821M/s
+BM_Revalue/1/real_time_median          5.78 ms         5.78 ms            5 trades=10k trades_per_s=1.72979M/s
+BM_Revalue/1/real_time_stddev          1.52 ms         1.51 ms            5 trades=0 trades_per_s=293.346k/s
+BM_Revalue/1/real_time_cv             22.95 %         23.09 %             5 trades=0.00% trades_per_s=18.71%
+BM_Revalue/2/real_time_mean            4.54 ms        0.064 ms            5 trades=10k trades_per_s=2.24178M/s
+BM_Revalue/2/real_time_median          4.85 ms        0.066 ms            5 trades=10k trades_per_s=2.06091M/s
+BM_Revalue/2/real_time_stddev         0.618 ms        0.015 ms            5 trades=0 trades_per_s=366.26k/s
+BM_Revalue/2/real_time_cv             13.60 %         24.15 %             5 trades=0.00% trades_per_s=16.34%
+BM_Revalue/4/real_time_mean            6.12 ms        0.119 ms            5 trades=10k trades_per_s=1.63829M/s
+BM_Revalue/4/real_time_median          6.27 ms        0.124 ms            5 trades=10k trades_per_s=1.59442M/s
+BM_Revalue/4/real_time_stddev         0.385 ms        0.016 ms            5 trades=0 trades_per_s=107.986k/s
+BM_Revalue/4/real_time_cv              6.28 %         13.05 %             5 trades=0.00% trades_per_s=6.59%
+BM_Revalue/8/real_time_mean            5.12 ms        0.230 ms            5 trades=10k trades_per_s=1.97198M/s
+BM_Revalue/8/real_time_median          5.04 ms        0.226 ms            5 trades=10k trades_per_s=1.98553M/s
+BM_Revalue/8/real_time_stddev         0.538 ms        0.033 ms            5 trades=0 trades_per_s=205.845k/s
+BM_Revalue/8/real_time_cv             10.52 %         14.22 %             5 trades=0.00% trades_per_s=10.44%
+BM_RiskReport/1/real_time_mean          158 ms          157 ms            5 curves=20
+BM_RiskReport/1/real_time_median        150 ms          150 ms            5 curves=20
+BM_RiskReport/1/real_time_stddev       30.0 ms         31.0 ms            5 curves=0
+BM_RiskReport/1/real_time_cv          18.99 %         19.74 %             5 curves=0.00%
+BM_RiskReport/2/real_time_mean         89.5 ms         3.50 ms            5 curves=20
+BM_RiskReport/2/real_time_median       89.8 ms         3.39 ms            5 curves=20
+BM_RiskReport/2/real_time_stddev       16.8 ms        0.453 ms            5 curves=0
+BM_RiskReport/2/real_time_cv          18.77 %         12.96 %             5 curves=0.00%
+BM_RiskReport/4/real_time_mean         92.4 ms         4.49 ms            5 curves=20
+BM_RiskReport/4/real_time_median       93.4 ms         4.48 ms            5 curves=20
+BM_RiskReport/4/real_time_stddev       2.56 ms        0.089 ms            5 curves=0
+BM_RiskReport/4/real_time_cv           2.77 %          1.98 %             5 curves=0.00%
+BM_RiskReport/8/real_time_mean         89.5 ms         4.55 ms            5 curves=20
+BM_RiskReport/8/real_time_median       95.0 ms         4.42 ms            5 curves=20
+BM_RiskReport/8/real_time_stddev       12.4 ms        0.615 ms            5 curves=0
+BM_RiskReport/8/real_time_cv          13.81 %         13.52 %             5 curves=0.00%

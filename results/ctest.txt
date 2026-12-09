@@ -1,0 +1,70 @@
+Internal ctest changing into directory: /home/claude/rates-pricer/build
+Test project /home/claude/rates-pricer/build
+      Start  1: Solver.NewtonFindsSquareRoot
+ 1/32 Test  #1: Solver.NewtonFindsSquareRoot ................................   Passed    0.01 sec
+      Start  2: Solver.FallsBackToBrentWhenNewtonDiverges
+ 2/32 Test  #2: Solver.FallsBackToBrentWhenNewtonDiverges ...................   Passed    0.00 sec
+      Start  3: Solver.BrentRequiresBracket
+ 3/32 Test  #3: Solver.BrentRequiresBracket .................................   Passed    0.00 sec
+      Start  4: Curve.LogLinearInterpolationOnDiscountFactors
+ 4/32 Test  #4: Curve.LogLinearInterpolationOnDiscountFactors ...............   Passed    0.00 sec
+      Start  5: Curve.RejectsBadNodes
+ 5/32 Test  #5: Curve.RejectsBadNodes .......................................   Passed    0.00 sec
+      Start  6: Bootstrap.RepricesEveryInputInstrument
+ 6/32 Test  #6: Bootstrap.RepricesEveryInputInstrument ......................   Passed    0.00 sec
+      Start  7: Bootstrap.DiscountFactorsDecreaseForPositiveRates
+ 7/32 Test  #7: Bootstrap.DiscountFactorsDecreaseForPositiveRates ...........   Passed    0.00 sec
+      Start  8: Bootstrap.ParsesTenors
+ 8/32 Test  #8: Bootstrap.ParsesTenors ......................................   Passed    0.00 sec
+      Start  9: Swap.SingleCurveFloatLegEqualsDiscountDifference
+ 9/32 Test  #9: Swap.SingleCurveFloatLegEqualsDiscountDifference ............   Passed    0.00 sec
+      Start 10: Deposit.PvIsZeroAtImpliedRate
+10/32 Test #10: Deposit.PvIsZeroAtImpliedRate ...............................   Passed    0.00 sec
+      Start 11: Date.RoundTripAndWeekday
+11/32 Test #11: Date.RoundTripAndWeekday ....................................   Passed    0.00 sec
+      Start 12: Date.InvalidDatesThrow
+12/32 Test #12: Date.InvalidDatesThrow ......................................   Passed    0.00 sec
+      Start 13: Date.AddMonthsClampsToMonthEnd
+13/32 Test #13: Date.AddMonthsClampsToMonthEnd ..............................   Passed    0.00 sec
+      Start 14: DayCount.Act360AndAct365F
+14/32 Test #14: DayCount.Act360AndAct365F ...................................   Passed    0.00 sec
+      Start 15: DayCount.Thirty360BondBasisEdgeCases
+15/32 Test #15: DayCount.Thirty360BondBasisEdgeCases ........................   Passed    0.00 sec
+      Start 16: Calendar.TargetHolidays
+16/32 Test #16: Calendar.TargetHolidays .....................................   Passed    0.00 sec
+      Start 17: Calendar.ModifiedFollowingStaysInMonth
+17/32 Test #17: Calendar.ModifiedFollowingStaysInMonth ......................   Passed    0.00 sec
+      Start 18: Calendar.AdvanceBusinessDaysSkipsHolidays
+18/32 Test #18: Calendar.AdvanceBusinessDaysSkipsHolidays ...................   Passed    0.00 sec
+      Start 19: Schedule.AnnualScheduleIsAdjusted
+19/32 Test #19: Schedule.AnnualScheduleIsAdjusted ...........................   Passed    0.00 sec
+      Start 20: Schedule.ShortFrontStubWhenTermIsBroken
+20/32 Test #20: Schedule.ShortFrontStubWhenTermIsBroken .....................   Passed    0.00 sec
+      Start 21: BlackScholes.ReferenceValue
+21/32 Test #21: BlackScholes.ReferenceValue .................................   Passed    0.00 sec
+      Start 22: BlackScholes.PutCallParity
+22/32 Test #22: BlackScholes.PutCallParity ..................................   Passed    0.00 sec
+      Start 23: BlackScholes.GreeksMatchFiniteDifferences
+23/32 Test #23: BlackScholes.GreeksMatchFiniteDifferences ...................   Passed    0.00 sec
+      Start 24: Black76.CallPutParityOnForward
+24/32 Test #24: Black76.CallPutParityOnForward ..............................   Passed    0.00 sec
+      Start 25: CapFloor.CapMinusFloorEqualsSwapletsAndCapletsArePositive
+25/32 Test #25: CapFloor.CapMinusFloorEqualsSwapletsAndCapletsArePositive ...   Passed    0.00 sec
+      Start 26: CapFloor.ValueIncreasesWithVolatility
+26/32 Test #26: CapFloor.ValueIncreasesWithVolatility .......................   Passed    0.00 sec
+      Start 27: Risk.ParallelForCoversEveryIndexOnce
+27/32 Test #27: Risk.ParallelForCoversEveryIndexOnce ........................   Passed    0.00 sec
+      Start 28: Risk.MultithreadedRevaluationMatchesSingleThread
+28/32 Test #28: Risk.MultithreadedRevaluationMatchesSingleThread ............   Passed    0.00 sec
+      Start 29: Risk.KeyRatesSumToParallelDv01
+29/32 Test #29: Risk.KeyRatesSumToParallelDv01 ..............................   Passed    0.00 sec
+      Start 30: Risk.PayerSwapAtParHasNegativeDv01AndZeroPv
+30/32 Test #30: Risk.PayerSwapAtParHasNegativeDv01AndZeroPv .................   Passed    0.00 sec
+      Start 31: Risk.PortfolioCsvRoundTrip
+31/32 Test #31: Risk.PortfolioCsvRoundTrip ..................................   Passed    0.00 sec
+      Start 32: Risk.RejectsMalformedPortfolio
+32/32 Test #32: Risk.RejectsMalformedPortfolio ..............................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 32
+
+Total Test time (real) =   0.08 sec

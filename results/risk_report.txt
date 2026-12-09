@@ -1,0 +1,26 @@
+trade date        2026-12-08 (spot 2026-12-10)
+quotes            18 (max repricing error 5.41e-16, Newton 18, Brent 0)
+trades            50
+total PV (EUR)    50758840.23
+parallel DV01     -172318.07
+key-rate DV01:
+    3M  -28.01
+    6M  -5813.66
+    9M  0.00
+    1Y  6681.13
+    2Y  -1393.34
+    3Y  -16995.50
+    4Y  -7055.73
+    5Y  417.32
+    6Y  -14.17
+    7Y  -32801.57
+    8Y  -20672.26
+    9Y  -45273.61
+   10Y  44582.21
+   12Y  -53514.55
+   15Y  -14942.54
+   20Y  58928.13
+   25Y  20920.29
+   30Y  -102692.77
+risk run          3.66 ms on 1 thread(s), 20 curves
+report            results/risk_report.csv

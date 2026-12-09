@@ -1,0 +1,10 @@
+{
+  "trade_date": "2026-12-08",
+  "snapshot": "data/ecb_aaa_par_yields_2026-12-08.csv",
+  "pillars": 18,
+  "max_abs_discount_factor_gap": 2.4369395390522186e-13,
+  "swaps_compared": 180,
+  "swap_notional_eur": 10000000.0,
+  "max_abs_swap_npv_gap_eur": 2.440996468067169e-06,
+  "max_abs_swap_npv_gap_per_unit_notional": 2.440996468067169e-13
+}
