@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install Python dependencies
-        run: pip install pybind11 QuantLib pytest numpy
+        run: pip install pybind11 QuantLib pytest numpy clang-format==18.1.3
       - name: Check formatting
         run: clang-format --dry-run --Werror include/rp/*.hpp src/*.cpp tests/cpp/*.cpp bench/*.cpp examples/*.cpp python/*.cpp
       - name: Configure
